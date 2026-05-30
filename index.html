@@ -1,0 +1,61 @@
+<html>
+    <head>
+        <title>Love Question </title>
+        <style>
+            body{
+                background-color: #ffd6e7;
+                font-family: Arial, Helvetica, sans-serif;
+                text-align: center ;
+                padding-top: 120px;
+            }
+            .box{
+                background-color: white;
+                width: 420px;
+                margin: auto;
+                padding: 30px;
+                border-radius: 20px;
+                box-shadow: 0px opx 15px gray;
+            }
+            h1{
+                color: deeppink;
+            }
+            button{
+                padding: 12px 20px;
+                margin: 15px;
+                border-radius: 10px;
+                font-size: 16px;
+                cursor: pointer;
+            }
+            .yes{
+                background-color: hotpink;
+                color: white;
+            }
+            .no{
+                background-color: black;
+                color: white;
+            }
+            #result{
+                margin-top: 20px;
+                font-size: 22px;
+                color: purple;
+                font-weight: bold;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="box">
+            <h1>Do you love me? </h1>
+            <button class="yes" onclick="yeslove()">yes</button>
+            <button class="no" onclick="nolove()">no</button>
+            <p id="result"></p>
+        </div>
+        <script>
+            function yeslove(){
+                document.getElementById("result").innerHTML =" I Love You too❤️";
+            }
+            function nolove(){
+                document.getElementById("result").innerHTML =" but i still love you😏💕";
+            }
+        </script>
+    </body>
+</html>
